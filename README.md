@@ -1,16 +1,13 @@
-## Hi there 👋
+### 🌸 Greetings! I'm SemDoce. 🌸
+##### An aspiring Full-Stack Developer.
 
-<!--
-**semdoce/semdoce** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+* 🔭 I’m currently working on a a scheduling application for a B2B logistics washing service, optimizing the vehicle wash agenda across multiple client fleets.
+* 🌱 I’m currently learning: [Mobile (React Native), MongoDB]
 
-Here are some ideas to get you started:
+### 🛠️ Tools
+**Frontend:** React, Tailwind CSS.  
+**Backend:** Node.js  
+**Databases:** PostgreSQL, MySQL 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔗 My linktree section
+[<img src="https://img.shields.io/badge/Linktree-00B577?style=for-the-badge&logo=linktree&logoColor=white" height="20"/>](https://linktr.ee/semdoce)
