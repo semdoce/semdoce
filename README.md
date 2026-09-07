@@ -1,13 +1,19 @@
-### 🌸 Greetings! I'm SemDoce. 🌸
-##### An aspiring Full-Stack Developer.
+### Greetings! I'm Sem Doce.
+##### Full-Stack Developer & CS Student
 
-* 🔭 I’m currently working on a a scheduling application for a B2B logistics washing service, optimizing the vehicle wash agenda across multiple client fleets.
-* 🌱 I’m currently learning: Mobile (React Native), MongoDB
+* 🔭 **Current Project:** Building an internal management & recruitment platform for our IEEE Student Branch.
+* 🌱 **Currently Learning:** Firebase, Design Patterns, React
 
-### 🛠️ Tools
-**Frontend:** React, Tailwind CSS.  
-**Backend:** Node.js, C, Java  
-**Databases:** PostgreSQL, MySQL 
+---
 
-### 🔗 My linktree section
-[<img src="https://img.shields.io/badge/Linktree-00B577?style=for-the-badge&logo=linktree&logoColor=white" height="20"/>](https://linktr.ee/semdoce)
+### 🛠️ Tech Stack
+* **Languages:** C, Java, JavaScript
+* **Frontend:** React, Tailwind CSS
+* **Backend:** Node.js
+* **Databases:** PostgreSQL, MySQL, MongoDB, Firebase
+* **Other Experiences (had contact):** GDScript, Luau, Go
+
+---
+
+### 🔗 Linktree Section
+[![Linktree](https://img.shields.io/badge/Linktree-00B577?style=for-the-badge&logo=linktree&logoColor=white)](https://linktr.ee/semdoce)
