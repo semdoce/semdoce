@@ -6,12 +6,12 @@
 
 ---
 
-### 🛠️ Tech Stack
-* **Languages:** C, Java, JavaScript
-* **Frontend:** React, Tailwind CSS
-* **Backend:** Node.js
+### 🛠️ Tech Skills
+* **Languages:** JavaScript, Java, C, Go
+* **Frontend:** React, Tailwind CSS, HTML5, CSS3
+* **Backend:** Node.js, Express, Spring Boot, RabbitMQ, Knex.js, Mongoose
 * **Databases:** PostgreSQL, MySQL, MongoDB, Firebase
-* **Other Experiences (had contact):** GDScript, Luau, Go
+* **Other Experiences (had contact):** GDScript, Luau, PowerShell
 
 ---
 
